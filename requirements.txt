@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langgraph
+langchain-chroma
+chromadb
+streamlit
+pandas
+python-dotenv
+pypdf
+python-docx
+pydantic
+tiktoken
